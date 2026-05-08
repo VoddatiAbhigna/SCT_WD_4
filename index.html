@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>To Do App</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>My Tasks</h1>
+
+  <!-- INPUT BOX -->
+
+  <div class="task-input">
+
+    <input
+      type="text"
+      id="taskInput"
+      placeholder="Enter task"
+    >
+
+    <input
+      type="datetime-local"
+      id="taskDate"
+    >
+
+    <select id="taskPriority">
+
+      <option>Low Priority</option>
+      <option>Medium Priority</option>
+      <option>High Priority</option>
+
+    </select>
+
+    <button id="addBtn">
+      Add Task
+    </button>
+
+  </div>
+
+  <!-- TASKS -->
+
+  <div id="taskList"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
